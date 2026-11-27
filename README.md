@@ -1,4 +1,4 @@
-# ufcalendar-com
+# UFC Calendar
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ufcalendar-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ufcalendar.com/
+UFC Calendar provides a comprehensive MMA event calendar covering UFC, PFL, ONE, RIZIN, KSW and other promotions. It aggregates schedules, results, rankings and fighter information from official announcements and public records, offering developers a reliable API for building MMA apps, analytics, and fan experiences.
+
+**Areas:** MMA · Sports · Calendar · API · Data
+
+## UFC Calendar on APIs.io
+
+Everything profiled for UFC Calendar is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ufcalendar-com/](https://apis.io/providers/ufcalendar-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [UFC Calendar Account API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-account-api/) — The Account API from UFC Calendar — 4 operation(s) for account.
+- [UFC Calendar Articles API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-articles-api/) — UFCalendar's own editorial archive — previews, recaps, investigations.
+- [UFC Calendar Broadcast API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-broadcast-api/) — The Broadcast API from UFC Calendar — 2 operation(s) for broadcast.
+- [UFC Calendar Discovery API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-discovery-api/) — Open endpoints that need no credential.
+- [UFC Calendar Events API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-events-api/) — The Events API from UFC Calendar — 11 operation(s) for events.
+- [UFC Calendar Fighters API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-fighters-api/) — The Fighters API from UFC Calendar — 9 operation(s) for fighters.
+- [UFC Calendar Fights API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-fights-api/) — The Fights API from UFC Calendar — 6 operation(s) for fights.
+- [UFC Calendar Matchmaker API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-matchmaker-api/) — UFCalendar's matchmaker — the fights worth making, scored by our own engine. Not a list of bookings.
+- [UFC Calendar Odds API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-odds-api/) — The UFCalendar consensus line: one anonymised line per corner across the sportsbooks we track. Information only, not betting advice.
+- [UFC Calendar Orgs API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-orgs-api/) — The Orgs API from UFC Calendar — 4 operation(s) for orgs.
+- [UFC Calendar Power Index API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-power-index-api/) — The Power Index API from UFC Calendar — 1 operation(s) for power index.
+- [UFC Calendar Predictions API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-predictions-api/) — The Predictions API from UFC Calendar — 1 operation(s) for predictions.
+- [UFC Calendar Rankings API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-rankings-api/) — The Rankings API from UFC Calendar — 3 operation(s) for rankings.
+- [UFC Calendar Referees API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-referees-api/) — The referee on every settled bout, derived from the bout record.
+- [UFC Calendar Rosters API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-rosters-api/) — A promotion's roster as published by the promotion itself (UFC): who it lists as active, off its roster or retired, and the confirmed moves between those.…
+- [UFC Calendar Scorecards API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-scorecards-api/) — The Scorecards API from UFC Calendar — 5 operation(s) for scorecards.
+- [UFC Calendar Search API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-search-api/) — The Search API from UFC Calendar — 1 operation(s) for search.
+- [UFC Calendar Stats API](https://apis.io/apis/ufcalendar-com/ufcalendar-com-stats-api/) — The Record Book (statistical leaderboards per promotion) and the year in review.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [UFC Calendar Agentic Access](https://apis.io/agentic-access/ufcalendar-com/ufcalendar-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EventLiveResponse](https://apis.io/schemas/ufcalendar-com/ufcalendar-com-event-live-response/)
+- [FighterDisciplineResponse](https://apis.io/schemas/ufcalendar-com/ufcalendar-com-fighter-discipline-response/)
+- [LeaderboardResponse](https://apis.io/schemas/ufcalendar-com/ufcalendar-com-leaderboard-response/)
+- [PowerIndexBoardResponse](https://apis.io/schemas/ufcalendar-com/ufcalendar-com-power-index-board-response/)
+- [RecordBookResponse](https://apis.io/schemas/ufcalendar-com/ufcalendar-com-record-book-response/)
+- [RosterMovesResponse](https://apis.io/schemas/ufcalendar-com/ufcalendar-com-roster-moves-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ufcalendar Com Context](https://apis.io/jsonld/ufcalendar-com/ufcalendar-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [UFC Calendar API Rules](https://apis.io/rules/ufcalendar-com/ufcalendar-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [UFC Calendar Authentication](https://apis.io/security/ufcalendar-com/ufcalendar-com-authentication/)
+- [UFC Calendar Domain Security](https://apis.io/security/ufcalendar-com/ufcalendar-com-domain-security/)
+- [UFC Calendar Vulnerability Disclosure](https://apis.io/security/ufcalendar-com/ufcalendar-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ufcalendar.com/)
+- [API reference](https://api.ufcalendar.com/docs)
+- [Blog](https://www.ufcalendar.com/blog)
+- [Terms of service](https://www.ufcalendar.com/terms)
+- [Privacy policy](https://www.ufcalendar.com/privacy)
+- [Status](https://www.ufcalendar.com/status)
+
+## API Evangelist rating
+
+**Kin Score 50.0** — developing · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 65.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 21.1 |
+
+**Agent readiness 60.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ufcalendar-com/](https://apis.io/providers/ufcalendar-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UFC Calendar: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ufcalendar-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
